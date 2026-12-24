@@ -1,6 +1,6 @@
 # Access gap: де в Нью-Йорку далеко до метро і парків
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ЛОГІН/access-gap/blob/main/access_gap.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mkravchynskyi/access-gap/blob/main/access_gap.ipynb)
 
 ## Задача
 
